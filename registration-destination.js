@@ -1,13 +1,14 @@
 ﻿(() => {
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
-  // Change only after the production destination, checkout and legal text are approved.
-  const productionCutover = false;
-  const productionDestination = "";
-  if (!local && !productionCutover) return;
+  // Set to the verified HTTPS registration URL when the hosted funnel is ready.
+  const hostedRegistrationURL = "";
   let hosted;
   if (!local) {
-    try { hosted = new URL(productionDestination); } catch { return; }
-    if (hosted.protocol !== "https:" || ["localhost", "127.0.0.1", "[::1]"].includes(hosted.hostname)) return;
+    try { hosted = new URL(hostedRegistrationURL); } catch { return; }
+    const host = hosted.hostname.toLowerCase();
+    if (hosted.protocol !== "https:" || hosted.username || hosted.password || hosted.hash ||
+        host === "localhost" || host.endsWith(".localhost") || host.endsWith(".local") ||
+        /^[\d.]+$/.test(host) || host.includes(":")) return;
   }
   const destination = local ? "http://localhost:5173/register/pointscheduler" : hosted.href;
   const fields = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
