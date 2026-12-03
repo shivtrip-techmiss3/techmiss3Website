@@ -1,7 +1,6 @@
 ﻿(() => {
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
-  // Set to the verified HTTPS registration URL when the hosted funnel is ready.
-  const hostedRegistrationURL = "";
+  const hostedRegistrationURL = "https://sales-crm-be-production.up.railway.app/register/pointscheduler";
   let hosted;
   if (!local) {
     try { hosted = new URL(hostedRegistrationURL); } catch { return; }
