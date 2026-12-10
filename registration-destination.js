@@ -1,6 +1,6 @@
 ﻿(() => {
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname);
-  const hostedRegistrationURL = "https://sales-crm-be-production.up.railway.app/register/pointscheduler";
+  const hostedRegistrationURL = "https://trial.techmiss3.com/register/pointscheduler";
   let hosted;
   if (!local) {
     try { hosted = new URL(hostedRegistrationURL); } catch { return; }
