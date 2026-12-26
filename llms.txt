@@ -26,7 +26,7 @@ PointScheduler fits searches for: therapy management software, therapy clinic ma
 - Parent App: in development: https://techmiss3.com/parent-app.html
 
 ## Plans and pricing
-- 15-day trial: ₹99, including setup, an onboarding call and WhatsApp support: https://techmiss3.com/pricing.html
+- 7-day trial: ₹99, including setup, an onboarding call and WhatsApp support: https://techmiss3.com/pricing.html
 - Plans after the trial: Solo, Growth and Enterprise, monthly or annual, prices on request
 
 ## Data protection
