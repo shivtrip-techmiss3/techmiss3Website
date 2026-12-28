@@ -23,7 +23,7 @@ PointScheduler fits searches for: therapy management software, therapy clinic ma
 - HR (HIRA): staff profiles, attendance by QR code, location or face recognition, leave, holidays and monthly salary: https://techmiss3.com/features/therapy-centre-hr.html
 - Expenses: categories, bill photos, who paid, reimbursements: https://techmiss3.com/features/therapy-centre-expenses.html
 - WhatsApp updates to parents from the centre's own number
-- Parent App: in development: https://techmiss3.com/parent-app.html
+- Parent Setu is available on Google Play: https://techmiss3.com/parent-app.html
 
 ## Plans and pricing
 - 7-day trial: ₹99, including setup, an onboarding call and WhatsApp support: https://techmiss3.com/pricing.html
