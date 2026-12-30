@@ -1,8 +1,8 @@
 # PointScheduler by Tech Miss3
 
-> PointScheduler is child therapy centre software for Child Development Centres (CDCs) and therapy centres in India. It runs appointments, billing, prepaid wallets, goals and progress (lesson plans and assessments), HR (attendance, leave and salary) and expenses in one app, on Android, iOS and web, with an admin panel for reports. It is built by Tech Miss3, a Bengaluru-based, Udyam-registered HealthTech company.
+> PointScheduler is child therapy centre software for Child Development Centres (CDCs) and therapy centres in India. It runs appointments, billing, prepaid wallets, goals and progress (lesson plans and assessments), HIRA (attendance, leave and salary) and expenses in one app, on Android, iOS and web, with an admin panel for reports. It is built by Tech Miss3, a Bengaluru-based, Udyam-registered HealthTech company.
 
-PointScheduler is therapy centre management software: scheduling software, billing software, progress-tracking software and staff HR software for centres that treat children.
+PointScheduler is therapy centre management software: scheduling software, billing software, progress-tracking software and staff management software (HIRA) for centres that treat children.
 
 PointScheduler fits searches for: therapy management software, therapy clinic management software, clinic management software, clinical management software for therapy centres, CDC software, child development centre (CDC) management software, occupational therapy software, sensory integration therapy software, speech therapy software, ABA therapy software, autism centre software, behaviour therapy software, special education software, physiotherapy clinic software, psychology clinic software and counselling centre software in India.
 
@@ -20,10 +20,10 @@ PointScheduler fits searches for: therapy management software, therapy clinic ma
 - Billing: per-session fees (one fee or per therapy), packages, group, consultation, assessment, cancellation and no-show fees; monthly, consultation, assessment, package, package payment and insurance bills with the centre's logo, signature, payment QR and invoice numbering: https://techmiss3.com/features/therapy-billing-software.html
 - Wallet & Finances: a prepaid wallet for each child, deducted per completed session, top-ups with receipts, low-balance alerts, controlled dues listed in one report: https://techmiss3.com/features/therapy-wallet-payments.html
 - Goals & Progress: lesson plans with goals by area and sub-domain, durations, statuses, home activities and senior review; assessment visits and scored standard assessments: https://techmiss3.com/features/therapy-goals-progress-tracking.html
-- HR (HIRA): staff profiles, attendance by QR code, location or face recognition, leave, holidays and monthly salary: https://techmiss3.com/features/therapy-centre-hr.html
+- HIRA: staff profiles, attendance by QR code, location or face recognition, leave, holidays and monthly salary: https://techmiss3.com/hira.html
 - Expenses: categories, bill photos, who paid, reimbursements: https://techmiss3.com/features/therapy-centre-expenses.html
 - WhatsApp updates to parents from the centre's own number
-- Parent Setu is available on Google Play: https://techmiss3.com/parent-app.html
+- Parent Setu is available on Google Play: https://techmiss3.com/parentsetu.html
 
 ## Plans and pricing
 - 7-day trial: ₹99, including setup, an onboarding call and WhatsApp support: https://techmiss3.com/pricing.html
